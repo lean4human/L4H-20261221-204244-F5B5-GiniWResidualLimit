@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At two the radical vanishes and the two terms are both one, giving zero.",
+      "clause": "giniWResidualLimit",
+      "conclusion": "The conjunction asserts nonnegativity and convergence to zero from the full real tail.",
+      "definitions": "The radicand is one minus four divided by the square of the real input.",
+      "dependencies": "The filter atTop and the zero neighborhood express the real limit. The radical is the real square root.",
+      "hypotheses": "The lower endpoint is included. Both x and x minus one are positive.",
+      "nonvacuity": "At three the difference is strictly positive by the square comparison.",
+      "quantifiers": "For each real x at least two and separately a limit over the positive real tail.",
+      "scope_and_credit": "Page 11, Appendix D, D1 through D6 give both claims in the stated edition, with the original byline preserved.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e9063420d5895e012328eae7477a9b65887bc15e6316218cdaacb1b585548e1c",
+  "repository": "lean4human/L4H-20261221-204244-F5B5-GiniWResidualLimit",
+  "reviewer_operation": "site-review-BjddCzUd7celEqGCfCwkDVWHrL0WNgkS7DUyH7qZ7Bg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "On page 11, D1 gives the real function and D4 and D5 assert the limit and sign. Comparing the radical with one minus two divided by x times x minus one in parentheses, the difference of squares has numerator four times x minus eight over the positive squared denominator. This gives the lower bound zero. The upper bound two divided by x gives convergence. Both titles and translations preserve the domain and limit.",
+  "source_digest": "98ed37c26ff8ec3d089e4b7bbe0e0ba73f8e10087072d539e86566bef52cc570",
+  "target_id": "proposition"
+}
