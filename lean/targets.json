@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a78cbb53ba00a35ba4e52557f20e28023e35c8f41799657cc18a4e81f645442a",
-      "source": {
-        "revision": "d42a7fcf5128f3956b840ea713c3c3b61c266c85",
-        "path": "README.md",
-        "sha256": "98ed37c26ff8ec3d089e4b7bbe0e0ba73f8e10087072d539e86566bef52cc570",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Page 11, Appendix D, Equations D1–D6",
-        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula."
-      },
       "reading": {
         "en": {
           "statement": "The real function $\\tau(x)=2/x-(x-1)(1-\\sqrt{1-4/x^2})$ satisfies $\\tau(x)\\ge0$ for every $x\\ge2$ and tends to zero as $x\\to+\\infty$.",
@@ -38,7 +23,46 @@
           "title": "Gini W 态剩余函数的非负性与极限",
           "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The equality endpoint x=2 is included. The limit is quantified over all sufficiently large real arguments.",
+        "correspondence": {
+          "conclusion": "The real function $\\tau(x)=2/x-(x-1)(1-\\sqrt{1-4/x^2})$ satisfies $\\tau(x)\\ge0$ for every $x\\ge2$ and tends to zero as $x\\to+\\infty$.",
+          "correspondence": "Equations D1 through D6 establish the nonnegativity and limit of the scalar extension of the W state residual. The independent Lean proof compares two nonnegative quantities by squaring and uses an upper bound tending to zero.",
+          "definitions": "Real argument at least two for the inequality. The limit is taken on the real line toward positive infinity. The square root is the nonnegative real square root.",
+          "hypotheses": "Real argument at least two for the inequality. The limit is taken on the real line toward positive infinity. The square root is the nonnegative real square root.",
+          "reviewer": "site-review-BjddCzUd7celEqGCfCwkDVWHrL0WNgkS7DUyH7qZ7Bg",
+          "scope": "Page 11, Appendix D, Equations D1–D6",
+          "source_statement": "The real function $\\tau(x)=2/x-(x-1)(1-\\sqrt{1-4/x^2})$ satisfies $\\tau(x)\\ge0$ for every $x\\ge2$ and tends to zero as $x\\to+\\infty$."
+        },
+        "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+        "domains": "Real argument at least two for the inequality. The limit is taken on the real line toward positive infinity. The square root is the nonnegative real square root.",
+        "evidence": {
+          "audit_sha256": "3bd56465aab0bc63ffb12535bde8c73bde5c9c47c6e029030e135443ea3b8f88",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e9063420d5895e012328eae7477a9b65887bc15e6316218cdaacb1b585548e1c"
+        },
+        "nonvacuity": "The exact value at two is zero, and the independently verified bound theorem gives strict positivity for every x greater than two.",
+        "preparer": "site-publication-d42a7fcf5128f3956b840ea713c3c3b61c266c85",
+        "reviewer": "site-review-BjddCzUd7celEqGCfCwkDVWHrL0WNgkS7DUyH7qZ7Bg",
+        "source_sha256": "98ed37c26ff8ec3d089e4b7bbe0e0ba73f8e10087072d539e86566bef52cc570",
+        "target_digest": "a78cbb53ba00a35ba4e52557f20e28023e35c8f41799657cc18a4e81f645442a"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 11, Appendix D, Equations D1–D6",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula.",
+        "revision": "d42a7fcf5128f3956b840ea713c3c3b61c266c85",
+        "sha256": "98ed37c26ff8ec3d089e4b7bbe0e0ba73f8e10087072d539e86566bef52cc570"
+      },
+      "state": "ready",
+      "target_digest": "a78cbb53ba00a35ba4e52557f20e28023e35c8f41799657cc18a4e81f645442a"
     }
   }
 }
